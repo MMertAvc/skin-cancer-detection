@@ -1,0 +1,10 @@
+*.h5
+*.pkl
+*.hdf5
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+venv/
+env/
+.DS_Store
